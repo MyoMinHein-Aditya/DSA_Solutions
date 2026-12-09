@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Binary Search
 
 ### 🚀 Performance
-- **Runtime:** 9 ms
-- **Memory:** 50.5 MB
+- **Runtime:** 203 ms
+- **Memory:** 15 MB
 
 ---
 
