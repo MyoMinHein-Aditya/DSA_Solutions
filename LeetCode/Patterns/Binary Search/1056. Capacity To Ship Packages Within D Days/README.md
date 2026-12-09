@@ -8,8 +8,8 @@
 Array, Binary Search
 
 ### 🚀 Performance
-- **Runtime:** 203 ms
-- **Memory:** 15 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
